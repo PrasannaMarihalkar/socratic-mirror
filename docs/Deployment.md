@@ -117,9 +117,9 @@ The backend's environment variables are defined by `Settings(BaseSettings)` in `
 Example `backend/.env` (values illustrative, never real secrets):
 
 ```bash
-GROQ_API_KEY=gsk_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-SUPABASE_URL=https://xxxxxxxxxxxxxxxxxxxxx.supabase.co
-SUPABASE_KEY=eyJxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+GROQ_API_KEY=<your-groq-api-key>
+SUPABASE_URL=https://<your-project-ref>.supabase.co
+SUPABASE_KEY=<your-supabase-key>
 ENVIRONMENT=development
 ```
 
